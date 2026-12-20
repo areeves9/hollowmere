@@ -43,3 +43,7 @@ add `&talk=brannoc` to open an NPC, and `&shop` to open their shop.
 4. Leveling and stat points
 5. The crypt: monsters, combat, loot, spells
 6. Sound, quests, polish
+
+## License
+
+MIT — see [LICENSE](LICENSE).
